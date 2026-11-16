@@ -3,9 +3,8 @@
   "specifiers": {
     "jsr:@dprint/formatter@0.6": "0.6.0",
     "jsr:@zod/zod@4.5.4": "4.5.4",
-    "npm:@dprint/typescript@0.96": "0.96.1",
-    "npm:pe-struct@0.9.4": "0.9.4",
-    "npm:type-fest@5": "5.10.0"
+    "npm:@dprint/typescript@0.101": "0.101.0",
+    "npm:pe-struct@0.9.4": "0.9.4"
   },
   "jsr": {
     "@dprint/formatter@0.6.0": {
@@ -16,30 +15,19 @@
     }
   },
   "npm": {
-    "@dprint/typescript@0.96.1": {
-      "integrity": "sha512-mz/nINSFQh1R5i2Qy90SWOCCK4SgNGRkNhCZba7LYmUkE4Zi8/45p8l8pqc9yN1fb4XY5Muhrzdh5Q3jFsYimw=="
+    "@dprint/typescript@0.101.0": {
+      "integrity": "sha512-UesK6sSHYFaQW8T1nbvjXTKm63dgbkobApw/AGRyovP+MnlqkgEM+GfVYnBP/b0GWmaBmk/GOkoR4j9DVSrAnQ=="
     },
     "pe-struct@0.9.4": {
       "integrity": "sha512-aGFWx9K+n1yl16YnRS6nkOnKNPF3jjxvKsLZeq4lSuvFNVrmlhgoArIHFIopXyA/zyxQA4tDljPPHFjHMvcSKA=="
-    },
-    "tagged-tag@1.0.0": {
-      "integrity": "sha512-yEFYrVhod+hdNyx7g5Bnkkb0G6si8HJurOoOEgC8B/O0uXLHlaey/65KRv6cuWBNhBgHKAROVpc7QyYqE5gFng=="
-    },
-    "type-fest@5.10.0": {
-      "integrity": "sha512-NoSdpq/WEiAg5sjmBkmV/hfxv6HJH4NqPNrqjtSO5CwRmpsDfaf4begxW34KdJykH/l1yHtwBWQkCRdoXO8mPA==",
-      "dependencies": [
-        "tagged-tag"
-      ]
     }
   },
   "workspace": {
     "dependencies": [
       "jsr:@dprint/formatter@0.6",
-      "jsr:@std/path@1",
       "jsr:@zod/zod@4.5.4",
-      "npm:@dprint/typescript@0.96",
-      "npm:pe-struct@0.9.4",
-      "npm:type-fest@5"
+      "npm:@dprint/typescript@0.101",
+      "npm:pe-struct@0.9.4"
     ]
   }
 }
