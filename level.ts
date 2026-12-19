@@ -833,7 +833,12 @@ export const OrdinaryCommentEvent = mergeShapesToObject(
 ).meta({ id: "OrdinaryCommentEvent" });
 export const SpriteCommentEvent = mergeShapesToObject(
   makeEventAutoProperties("Comment"),
-  { text: [z.string()], tab: z.literal("Sprites"), target: z.string(), y: [] },
+  {
+    text: [z.string()],
+    tab: z.literal("Decorations"),
+    target: z.string(),
+    y: [],
+  },
 ).meta({ id: "SpriteCommentEvent" });
 export const CommentEvent = z.union([
   OrdinaryCommentEvent,
