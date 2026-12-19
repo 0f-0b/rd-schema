@@ -7104,7 +7104,7 @@
         },
         "tab": {
           "type": "string",
-          "const": "Sprites"
+          "const": "Decorations"
         },
         "target": {
           "type": "string"

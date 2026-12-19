@@ -1810,7 +1810,7 @@ export type SpriteCommentEvent = {
   text: string;
   color?: ColorOrPaletteIndex | undefined;
   show?: boolean | undefined;
-  tab: "Sprites";
+  tab: "Decorations";
   target: string;
 };
 export type CommentEvent = OrdinaryCommentEvent | SpriteCommentEvent;
