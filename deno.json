@@ -2,7 +2,7 @@
   "unstable": ["raw-imports"],
   "imports": {
     "@dprint/formatter": "jsr:@dprint/formatter@0.6",
-    "@dprint/typescript": "npm:@dprint/typescript@0.101",
+    "@dprint/typescript": "npm:@dprint/typescript@0.104",
     "pe-struct": "npm:pe-struct@0.9.4",
     "zod": "jsr:@zod/zod@4.5.4"
   },

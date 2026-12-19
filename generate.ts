@@ -1,4 +1,4 @@
-#!/usr/bin/env -S deno run --allow-import=jsr.io:443 --allow-read --allow-write=character.d.ts,character.json,level.d.ts,level.json --allow-env=RD_ASSEMBLY_PATH
+#!/usr/bin/env -S deno run --env-file --allow-import=jsr.io:443 --allow-read --allow-write=character.d.ts,character.json,level.d.ts,level.json --allow-env=RD_ASSEMBLY_PATH
 
 import { createFromBuffer } from "@dprint/formatter";
 import tsPlugin from "@dprint/typescript/plugin.wasm" with { type: "bytes" };
